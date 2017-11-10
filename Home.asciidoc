@@ -1,3 +1,4 @@
 Welcome to the khadas.vim wiki!
 
-## Update firmware.
+. 
+. https://github.com/syaifulnizamyahya/khadas.vim/wiki/Update-firmware[Update firmware]
