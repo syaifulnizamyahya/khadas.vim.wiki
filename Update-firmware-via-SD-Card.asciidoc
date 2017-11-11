@@ -1,0 +1,6 @@
+## Update firmware via SD Card
+
+. Download http://www.mediafire.com/file/u349mo760o1dt6i/Burn_card_maker_V2.0.2_20150617_en.7z[Burn Card Maker] and run it.
+. Change language.
+image::https://i.imgur.com/hDs26uv.png[Change language]
+. If your SD Card has invisible partition, windows reported that SD Card need formatting or you wants to format and restore the SD Card, see Fixing SD Card/USB partition.
