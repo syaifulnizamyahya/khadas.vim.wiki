@@ -1,0 +1,1 @@
+1. Uncheck both erase flash and erase bootloader
